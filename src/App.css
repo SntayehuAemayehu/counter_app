@@ -1,0 +1,15 @@
+.App {
+ border-radius: 80%;
+ text-align: center;
+ background-color: darkslategray;
+
+}
+button{
+  color: blue;
+  background-color: aqua;
+}
+h2{
+  color: cornsilk;
+  justify-items: auto;
+  padding: 2%;
+}
